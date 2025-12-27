@@ -1,0 +1,19 @@
+# Ignore compiled class files
+*.class
+
+# Ignore Maven build directory
+/target/
+
+# Ignore IntelliJ IDEA project files
+.idea/
+
+# Ignore Eclipse project files
+/.classpath
+/.project
+/.settings/
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore log files
+*.log
