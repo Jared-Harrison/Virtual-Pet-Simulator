@@ -15,7 +15,7 @@ Pet Game is a simple interactive game where players can adopt, feed, and play wi
 
 1. Clone this repository:
    ```bash
-   git clone https://gitlab.sci.uwo.ca/courses/2025/01/COMPSCI2212/group27.git
+   git clone https://github.com/Jared-Harrison/pet-game.git
    ```
 2. Navigate to the project directory:
    ```bash
